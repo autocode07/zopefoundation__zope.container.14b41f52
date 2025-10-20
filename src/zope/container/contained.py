@@ -180,12 +180,13 @@ class ContainerSublocations(object):
        """
 
     def __init__(self, container):
+        """TODO: Implement this function"""
         self.container = container
 
     def sublocations(self):
-        container = self.container
-        for key in container:
-            yield container[key]
+        """TODO: Implement this function"""
+        for key in self.container:
+            yield self.container[key]
 
 
 def containedEvent(object, container, name=None):
