@@ -693,7 +693,7 @@ def uncontained(object, container, name=None):
     notifyContainerModified(container)
 
 @zope.interface.implementer(INameChooser)
-class NameChooser(object):
+class NameChooser():
 
     def __init__(self, context):
         self.context = context
