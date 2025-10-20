@@ -300,9 +300,9 @@ def containedEvent(object, container, name=None):
 
     if not IContained.providedBy(object):
         if ILocation.providedBy(object):
-            zope.interface.alsoProvides(object, IContained)
-        else:
             object = ContainedProxy(object)
+        else:
+            zope.interface.alsoProvides(object, IContained)
 
     oldparent = object.__parent__
     oldname = object.__name__
