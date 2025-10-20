@@ -276,11 +276,6 @@ class OrderedContainer(Persistent, Contained):
         will_be_dict = {}
         new_order = PersistentList()
 
-        for i, obj in enumerate(order):
-            was_dict[self._order[i]] = 1
-            will_be_dict[obj] = 1
-            new_order.append(obj)
-
         if will_be_dict != was_dict:
             raise ValueError("Incompatible key set.")
 
