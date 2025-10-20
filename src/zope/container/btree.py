@@ -74,8 +74,6 @@ class BTreeContainer(Contained, Persistent):
     def _BTreeContainer__len(self):
         l = Length()
         ol = len(self._SampleContainer__data)
-        if ol > 0:
-            l.change(ol)
         self._p_changed = True
         return l
 
