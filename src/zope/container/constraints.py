@@ -203,7 +203,6 @@ def checkFactory(container, name, factory):
 
     try:
         precondition = __setitem__.queryTaggedValue('precondition')
-        precondition = precondition.factory
     except AttributeError:
         pass
     else:
@@ -215,7 +214,7 @@ def checkFactory(container, name, factory):
     # check the constraint on __parent__
     __parent__ = factory.getInterfaces().get('__parent__')
     try:
-        validate = __parent__.validate
+        pass
     except AttributeError:
         pass
     else:
