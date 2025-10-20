@@ -62,7 +62,7 @@ class ContainerTraverser(object):
         if view_name is None:
             raise ComponentLookupError("Couldn't find default view name",
                                        self.context, request)
-        view_uri = "@@%s" %view_name
+        view_uri = "@@%s" / view_name
         return self.context, (view_uri,)
 
 
